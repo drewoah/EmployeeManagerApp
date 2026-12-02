@@ -22,4 +22,5 @@
 <form asp-action="Delete" asp-route-id="@Model.Id" method="post">
     <button type="submit" class="btn btn-danger">Delete</button>
     <a asp-action="Index" class="btn btn-outline-secondary">Cancel</a>
+    <input type="hidden" asp-for="Id" />
 </form>
