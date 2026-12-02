@@ -1,0 +1,30 @@
+﻿@model IEnumerable<EmployeeManagerApp.Models.Employee>
+
+<h2>Employee List</h2>
+<a asp-controller="Employees" asp-action="Create" class="btn btn-primary mb-3">Add New Employee</a>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Full Name</th>
+            <th>Department</th>
+            <th>Salary</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var obj in Model)
+        {
+            <tr>
+                <td>@obj.FullName</td>
+                <td>@obj.Department</td>
+                <td>@obj.Salary</td>
+                <td>
+                    <a asp-controller="Employees" asp-action="Details" asp-route-id="@obj.Id" class="btn btn-sm btn-info">Details</a>
+                    <a asp-controller="Employees" asp-action="Edit" asp-route-id="@obj.Id" class="btn btn-sm btn-warning">Edit</a>
+                    <a asp-controller="Employees" asp-action="Delete" asp-route-id="@obj.Id" class="btn btn-sm btn-danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

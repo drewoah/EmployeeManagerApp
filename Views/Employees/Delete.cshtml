@@ -1,0 +1,24 @@
+﻿@model EmployeeManagerApp.Models.Employee
+
+<form method="post" asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+    <div class="border p-3 mt-4">
+        <h2>Delete Employee</h2>
+        <h4 class="text-danger">Are you sure you want to delete this?</h4>
+        <hr />
+        <div class="mb-3">
+            <label asp-for="FullName"></label>
+            <input asp-for="FullName" disabled class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label asp-for="Department"></label>
+            <input asp-for="Department" disabled class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label asp-for="Salary"></label>
+            <input asp-for="Salary" disabled class="form-control" />
+        </div>
+        <button type="submit" class="btn btn-danger" style="width:150px">Delete</button>
+        <a asp-controller="Employees" asp-action="Index" class="btn btn-secondary" style="width:150px">Back to List</a>
+    </div>
+</form>
