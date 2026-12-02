@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="../EmployeeManagerApp.Test/EmployeeManagerApp.Test.csproj" Id="2bf90d78-ea40-4816-925b-874c0c1efe57" />
   <Project Path="EmployeeManagerApp.csproj" />
 </Solution>
